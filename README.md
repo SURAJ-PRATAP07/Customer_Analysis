@@ -32,7 +32,6 @@ The analysis was performed on **3,900 customer transactions** across multiple pr
 | ---------------- | ----------------------------------- |
 | Python           | Data Cleaning & Feature Engineering |
 | Pandas           | Data Manipulation                   |
-| PostgreSQL       | Database Storage & Analysis         |
 | SQL              | Business Querying                   |
 | Power BI         | Interactive Dashboard               |
 | Jupyter Notebook | Development Environment             |
