@@ -214,35 +214,6 @@ Focus campaigns on:
 * Express shipping users
 
 
-
----
-
-## 📁 Project Structure
-
-```text
-Customer-Shopping-Behavior-Analysis/
-│
-├── data/
-│   └── shopping_trends.csv
-│
-├── notebooks/
-│   └── customer_analysis.ipynb
-│
-├── sql/
-│   └── SQL_Codes.sql
-│
-├── dashboard/
-│   └── Customer_Behavior_Dashboard.pbix
-│
-├── reports/
-│   └── Customer Shopping Behavior Analysis.pdf
-│
-├── images/
-│   └── dashboard.png
-│
-└── README.md
-```
-
 ---
 
 ## 🚀 How to Run
@@ -250,7 +221,7 @@ Customer-Shopping-Behavior-Analysis/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/SURAJ-PRATAP07/customer-shopping-behavior-analysis.git
+git clone https://github.com/SURAJ-PRATAP07/Customer_Analysis.git
 ```
 
 ### Install Dependencies
